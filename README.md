@@ -56,6 +56,6 @@ end
 
 ## Elsewhere
 
-Sim racing badly in Assetto Corsa · keeping a 2005 Mercedes alive through willpower · running a home lab that is definitely not too loud for the room it's in.
+Sim racing badly in Assetto Corsa · keeping a 2006 Toyota Rav4 alive through willpower · running a home lab that is definitely not too loud for the room it's in.
 
 📫 akramsiefeddine@gmail.com
