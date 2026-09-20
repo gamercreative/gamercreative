@@ -27,7 +27,7 @@ end
 
 **WRO Future Engineers car** — autonomous car on a Raspberry Pi, all Python, no robotics framework. PID lane-centering off ultrasonic differences, colour-threshold pillar detection, lap counting, and a reverse-out manoeuvre for when optimism meets a wall.
 
-**Meshwar Lebnen** *(private)* — ~30-table production database across seven business domains, every migration since the initial schema, an append-only inventory ledger that survives simultaneous orders, and a two-currency double-entry ledger whose CI check fails the build if the books don't balance. Accounting is just a data structure with strong opinions.
+**Meshwar Lebnen** *(private)* — ~100-table production database across seven business domains, every migration since the initial schema, an append-only inventory ledger that survives simultaneous orders, and a two-currency double-entry ledger whose CI check fails the build if the books don't balance. Accounting is just a data structure with strong opinions.
 
 **Pass** *(private)* — nightlife ticketing with a double-entry attribution ledger, so the promoter who actually drove the sale gets credited. Built because the current process is screenshots.
 
