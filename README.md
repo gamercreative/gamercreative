@@ -2,11 +2,11 @@
 
 **Computer & Communications Engineering** · **Data Engineering** · **AI/ML & Robotics** · Beirut, Lebanon
 
-Data Engineering Lead and engineering student building reliable data systems, machine-learning projects, and robotics—from first principles.
+Engineering student building reliable data systems, machine-learning projects, and robotics—from first principles.
 
 ```julia
 struct Akram
-    role      :: String   # "Data Engineering Lead @ Meshwar Lebnen"
+    role      :: String   # "AI Society President · IEEE Student Branch Vice Chair @ UA"
     studying  :: String   # "CCE @ Université Antonine, class of 2028"
     building  :: Vector{String}
     philosophy:: String   # "implement it once by hand, then you may use the library"
